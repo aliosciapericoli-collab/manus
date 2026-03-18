@@ -1,0 +1,257 @@
+---
+layout: layouts/base.njk
+title: Visitare Villa Lante — Orari, Biglietti e Come Arrivare
+description: "Tutto quello che devi sapere per visitare Villa Lante a Bagnaia (Viterbo): orari di apertura, prezzi biglietti, come arrivare da Roma, parcheggio e consigli pratici."
+canonical: https://www.villalante.it/visita/
+ogImage: /images/villa-lante-hero.jpg
+lang: it
+alternateUrl: /en/visit/
+permalink: /visita/
+schemaType: FAQPage
+---
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="breadcrumb">
+      <a href="/">Home</a>
+      <span aria-hidden="true">›</span>
+      <span>Visita</span>
+    </nav>
+    <h1>Visita Villa Lante</h1>
+    <p>Orari, biglietti, come arrivare e tutti i consigli pratici per organizzare la tua visita al più bel giardino d'Italia.</p>
+  </div>
+</div>
+
+<!-- AVVISO LAVORI -->
+<section class="section" style="padding-bottom:0;">
+  <div class="container">
+    <div class="avviso">
+      <strong>⚠️ Avviso Lavori PNRR</strong>
+      <p>Fino alla primavera 2026 sono in corso importanti lavori di restauro finanziati dal PNRR (7 milioni di euro). Il percorso potrebbe subire limitazioni e alcune fontane potrebbero essere temporaneamente prive d'acqua. Il biglietto è applicato a tariffa ridotta durante i lavori. Consultare il sito del Ministero per aggiornamenti.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ORARI E BIGLIETTI -->
+<section class="section">
+  <div class="container">
+    <div class="grid-2">
+
+      <!-- ORARI -->
+      <div>
+        <h2>🕐 Orari di Apertura</h2>
+        <div class="divider divider--left"></div>
+        <p>Villa Lante è aperta da <strong>martedì a domenica</strong>, con orari variabili per stagione. Chiusa il lunedì, il 1° gennaio, il 1° maggio e il 25 dicembre.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Periodo</th>
+                <th>Orario</th>
+                <th>Ult. Ingresso</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for o in orari %}
+              <tr>
+                <td><strong>{{ o.mese }}</strong></td>
+                <td>{{ o.orario }}</td>
+                <td>{{ o.ultimo_ingresso }}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:0.875rem;color:var(--pietra);margin-top:0.75rem;">
+          ℹ️ Gli orari possono variare in occasione di eventi speciali o festività. Si consiglia di verificare sul sito ufficiale del Ministero della Cultura prima della visita.
+        </p>
+      </div>
+
+      <!-- BIGLIETTI -->
+      <div>
+        <h2>🎫 Biglietti</h2>
+        <div class="divider divider--left"></div>
+        <p>L'acquisto dei biglietti può avvenire <strong>direttamente alla cassa</strong> all'ingresso o attraverso il sistema di prenotazione online del Ministero della Cultura.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Categoria</th>
+                <th>Prezzo</th>
+                <th>Note</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for b in biglietti %}
+              <tr>
+                <td><strong>{{ b.categoria }}</strong></td>
+                <td>{{ b.prezzo }}</td>
+                <td>{{ b.note }}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:0.875rem;color:var(--pietra);margin-top:0.75rem;">
+          🌟 Ogni <strong>prima domenica del mese</strong>: ingresso gratuito per tutti (iniziativa "Domeniche al Museo" del MiC).
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COME ARRIVARE -->
+<section class="section section--crema">
+  <div class="container">
+    <h2>📍 Come Arrivare</h2>
+    <div class="divider divider--left"></div>
+    <p>Villa Lante si trova a <strong>Bagnaia</strong>, piccola frazione del comune di Viterbo, a soli 5 km dal centro città.</p>
+
+    <div class="grid-2" style="margin:2rem 0;">
+      <div>
+        <h3>🚗 In Auto</h3>
+        <p><strong>Da Roma (104 km):</strong> SS2 Via Cassia fino a Viterbo, poi seguire le indicazioni per Bagnaia.</p>
+        <p><strong>Via Autostrada:</strong> A1 uscita Attigliano, poi SP Bomarzese verso SS675, uscita Bagnaia-Montefiascone.</p>
+        <p><strong>Da Firenze:</strong> A1 uscita Orvieto Scalo, poi SS71 verso Viterbo, seguire Bagnaia.</p>
+        <p>🅿️ <strong>Parcheggio gratuito</strong> disponibile fuori dal borgo storico di Bagnaia, a circa 5 minuti a piedi dall'ingresso.</p>
+      </div>
+      <div>
+        <h3>🚌 In Autobus</h3>
+        <p>Da Viterbo centro è disponibile il servizio di autobus urbano <strong>COTRAL</strong> con fermata a Bagnaia. Frequenza: circa ogni 30-60 minuti.</p>
+        <p><strong>Da Roma:</strong> Autobus COTRAL da Roma Saxa Rubra (Metro A fermata Ottaviano/Lepanto, poi treno Roma-Viterbo) fino a Viterbo, poi bus per Bagnaia.</p>
+        <h3>🚂 In Treno</h3>
+        <p>Linea ferroviaria <strong>Roma-Viterbo</strong> (da Roma Ostiense o Roma San Pietro). Da Viterbo stazione, autobus o taxi per Bagnaia (5 km). Tempo totale da Roma: circa 2 ore.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-bottom:1.5rem;">📌 Mappa</h3>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3000!2d12.105!3d42.434!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132f2a9c6d5c1111%3A0x1a2b3c4d5e6f7890!2sVilla%20Lante%2C%20Bagnaia%2C%20VT!5e0!3m2!1sit!2sit!4v1700000000000"
+      class="map-embed"
+      title="Mappa Villa Lante, Bagnaia (VT)"
+      loading="lazy"
+      allowfullscreen=""
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+<!-- NELLE VICINANZE -->
+<section class="section">
+  <div class="container">
+    <h2>🗺 Nelle Vicinanze</h2>
+    <div class="divider divider--left"></div>
+    <p>Villa Lante è il punto di partenza ideale per esplorare la <strong>Tuscia</strong>, uno dei territori storici più affascinanti del Lazio:</p>
+
+    <div class="grid-2" style="margin:2rem 0;max-width:900px;">
+      <a href="https://www.palazzodeipapi.net" target="_blank" rel="noopener" class="nearby-card">
+        <div class="nearby-icon">🏰</div>
+        <div>
+          <h4>Palazzo dei Papi — Viterbo</h4>
+          <p>5 km · Centro storico medievale di Viterbo, uno dei meglio conservati d'Italia.</p>
+        </div>
+      </a>
+      <div class="nearby-card">
+        <div class="nearby-icon">🌊</div>
+        <div>
+          <h4>Terme dei Papi</h4>
+          <p>5 km · Piscine termali all'aperto con acqua sulfurea naturale. Relax dopo la visita.</p>
+        </div>
+      </div>
+      <a href="https://www.archeoares.it" target="_blank" rel="noopener" class="nearby-card">
+        <div class="nearby-icon">👹</div>
+        <div>
+          <h4>Parco dei Mostri — Bomarzo</h4>
+          <p>18 km · Il Sacro Bosco con le sculture mostruose del principe Orsini (XVI sec.).</p>
+        </div>
+      </a>
+      <div class="nearby-card">
+        <div class="nearby-icon">🏛</div>
+        <div>
+          <h4>Palazzo Farnese — Caprarola</h4>
+          <p>25 km · La villa pentagonale del Vignola, lo stesso architetto di Villa Lante.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONSIGLI -->
+<section class="section section--crema">
+  <div class="container">
+    <h2>💡 Consigli per la Visita</h2>
+    <div class="divider divider--left"></div>
+
+    <div class="grid-3">
+      <div class="feature-card">
+        <div class="feature-icon">👟</div>
+        <h3>Abbigliamento</h3>
+        <p>Indossa scarpe comode: il giardino si percorre su terreni in leggera pendenza. In estate porta un cappello, il sole può essere intenso.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🌅</div>
+        <h3>Orario Migliore</h3>
+        <p>In estate visita preferibilmente la mattina presto o nel tardo pomeriggio per evitare il caldo e la folla. In primavera e autunno le condizioni sono ideali tutto il giorno.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📸</div>
+        <h3>Fotografia</h3>
+        <p>La luce del mattino presto illumina il giardino dal basso verso l'alto, creando giochi di luce sulle fontane. Il tardo pomeriggio regala luci dorate sulla pietra peperino.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">⏱</div>
+        <h3>Durata Visita</h3>
+        <p>Calcola almeno 2 ore per il giardino + 45 minuti per le palazzine. Per una visita approfondita con guida, prevedi mezza giornata.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🧒</div>
+        <h3>Con Bambini</h3>
+        <p>Villa Lante è adatta alle famiglie con bambini. I giochi d'acqua affascinano i più piccoli. Under 18 entrano gratis.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">♿</div>
+        <h3>Accessibilità</h3>
+        <p>Il giardino ha percorsi in parte in pendenza. Alcune aree sono accessibili in sedia a rotelle. Contattare in anticipo per informazioni specifiche.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+  <div class="container">
+    <div style="max-width:800px;">
+      <h2>❓ Domande Frequenti</h2>
+      <div class="divider divider--left"></div>
+
+      <details style="margin-bottom:1rem;border:1px solid rgba(45,80,22,0.1);border-radius:8px;overflow:hidden;">
+        <summary style="padding:1rem 1.25rem;cursor:pointer;font-weight:600;background:var(--crema);color:var(--verde);">Quanto costa il biglietto per Villa Lante?</summary>
+        <div style="padding:1rem 1.25rem;">
+          <p>Il biglietto intero costa <strong>€8,00</strong>. Il ridotto (18-25 anni) è <strong>€2,00</strong>. I minori di 18 anni entrano gratis. La prima domenica del mese l'ingresso è gratuito per tutti (iniziativa "Domeniche al Museo" del MiC). Durante i lavori PNRR (fino primavera 2026) il biglietto è a tariffa ridotta.</p>
+        </div>
+      </details>
+
+      <details style="margin-bottom:1rem;border:1px solid rgba(45,80,22,0.1);border-radius:8px;overflow:hidden;">
+        <summary style="padding:1rem 1.25rem;cursor:pointer;font-weight:600;background:var(--crema);color:var(--verde);">Quali sono gli orari di apertura di Villa Lante?</summary>
+        <div style="padding:1rem 1.25rem;">
+          <p>Villa Lante è aperta da martedì a domenica. Gli orari variano per stagione: <strong>8:30–16:30</strong> in inverno (gen-feb, nov-dic), fino alle <strong>8:30–19:30</strong> in piena estate (16 apr–15 set). Chiusa il lunedì, 1° gennaio, 1° maggio e 25 dicembre.</p>
+        </div>
+      </details>
+
+      <details style="margin-bottom:1rem;border:1px solid rgba(45,80,22,0.1);border-radius:8px;overflow:hidden;">
+        <summary style="padding:1rem 1.25rem;cursor:pointer;font-weight:600;background:var(--crema);color:var(--verde);">Come si arriva a Villa Lante da Roma?</summary>
+        <div style="padding:1rem 1.25rem;">
+          <p>Da Roma si percorrono circa <strong>104 km</strong> via SS2 Via Cassia fino a Viterbo, poi si segue per Bagnaia (5 km). In auto: autostrada A1 uscita Attigliano, poi SP Bomarzese verso SS675 uscita Bagnaia. In treno: linea Roma-Viterbo da Roma Ostiense, poi autobus per Bagnaia.</p>
+        </div>
+      </details>
+
+      <details style="margin-bottom:1rem;border:1px solid rgba(45,80,22,0.1);border-radius:8px;overflow:hidden;">
+        <summary style="padding:1rem 1.25rem;cursor:pointer;font-weight:600;background:var(--crema);color:var(--verde);">Villa Lante è aperta durante i lavori di restauro?</summary>
+        <div style="padding:1rem 1.25rem;">
+          <p>Sì, Villa Lante rimane <strong>aperta al pubblico</strong> durante i lavori PNRR (fino primavera 2026), ma il percorso potrebbe subire limitazioni parziali e alcune fontane potrebbero essere temporaneamente prive d'acqua. Il biglietto è a tariffa ridotta come compensazione.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>

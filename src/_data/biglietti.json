@@ -1,0 +1,7 @@
+[
+  { "categoria": "Intero", "prezzo": "€ 8,00", "note": "" },
+  { "categoria": "Ridotto (18–25 anni)", "prezzo": "€ 2,00", "note": "Con documento d'identità" },
+  { "categoria": "Gratuito (under 18)", "prezzo": "€ 0,00", "note": "" },
+  { "categoria": "Prima domenica del mese", "prezzo": "Gratuito", "note": "Per tutti i visitatori" },
+  { "categoria": "Lavori PNRR (fino primavera 2026)", "prezzo": "Ridotto", "note": "Percorso con limitazioni" }
+]

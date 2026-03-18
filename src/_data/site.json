@@ -1,0 +1,13 @@
+{
+  "title": "Villa Lante di Bagnaia",
+  "description": "Villa Lante a Bagnaia, Viterbo — il più bel giardino manierista d'Italia. Fontane, affreschi e cinque secoli di storia.",
+  "url": "https://www.villalante.it",
+  "locale": "it_IT",
+  "twitterHandle": "@villalante",
+  "email": "drm-laz.villalante@cultura.gov.it",
+  "phone": "+39 0761 288008",
+  "address": "Via Jacopo Barozzi, 71 — 01100 Bagnaia (VT)",
+  "mapsEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2946.0!2d12.1311!3d42.4220!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132f2a9c6d5c1111%3A0x1a2b3c4d5e6f7890!2sVilla%20Lante!5e0!3m2!1sit!2sit!4v1700000000000",
+  "ogImageDefault": "/images/villa-lante-hero.jpg",
+  "year": 2026
+}

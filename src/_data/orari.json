@@ -1,0 +1,8 @@
+[
+  { "mese": "Gennaio–Febbraio", "orario": "8:30–16:30", "ultimo_ingresso": "16:00" },
+  { "mese": "Marzo", "orario": "8:30–17:30", "ultimo_ingresso": "17:00" },
+  { "mese": "1–15 Aprile", "orario": "8:30–18:30", "ultimo_ingresso": "18:00" },
+  { "mese": "16 Aprile–15 Settembre", "orario": "8:30–19:30", "ultimo_ingresso": "19:00" },
+  { "mese": "16 Settembre–31 Ottobre", "orario": "8:30–18:30", "ultimo_ingresso": "18:00" },
+  { "mese": "Novembre–Dicembre", "orario": "8:30–16:30", "ultimo_ingresso": "16:00" }
+]

@@ -1,0 +1,48 @@
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a href="{% if lang == 'en' %}/en/{% else %}/{% endif %}" class="site-logo" aria-label="Villa Lante — Home">
+      <picture>
+        <source srcset="/images/logo.webp" type="image/webp">
+        <img src="/images/logo.png" alt="Villa Lante logo" width="40" height="40">
+      </picture>
+      <div class="logo-text">
+        Villa Lante
+        <span>Bagnaia · Viterbo</span>
+      </div>
+    </a>
+
+    <button class="nav-hamburger" aria-label="Apri menu" aria-expanded="false" aria-controls="nav-main">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="nav-main" class="nav-main" role="navigation" aria-label="Navigazione principale">
+      {% if lang == 'en' %}
+      <a href="/en/">Home</a>
+      <a href="/en/history/">History</a>
+      <a href="/en/garden/">Garden</a>
+      <a href="/en/villas/">Villas</a>
+      <a href="/en/visit/">Visit</a>
+      <a href="/en/contact/">Contact</a>
+      <div class="nav-lang">
+        <a href="{{ alternateUrl | default('/') }}" hreflang="it">IT</a>
+        <a href="/en/" class="active" hreflang="en">EN</a>
+      </div>
+      <a href="/en/visit/" class="btn nav-cta">🎫 Visit</a>
+      {% else %}
+      <a href="/">Home</a>
+      <a href="/storia/">Storia</a>
+      <a href="/giardino/">Giardino</a>
+      <a href="/palazzine/">Palazzine</a>
+      <a href="/visita/">Visita</a>
+      <a href="/contatti/">Contatti</a>
+      <div class="nav-lang">
+        <a href="/" class="active" hreflang="it">IT</a>
+        <a href="{{ alternateUrl | default('/en/') }}" hreflang="en">EN</a>
+      </div>
+      <a href="/visita/" class="btn nav-cta">🎫 Prenota</a>
+      {% endif %}
+    </nav>
+  </div>
+</header>

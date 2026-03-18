@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="{{ lang | default('it') }}" class="{{ 'lang-en' if lang == 'en' else 'lang-it' }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5">
+
+  <!-- Primary Meta -->
+  <title>{{ title }} | Villa Lante di Bagnaia</title>
+  <meta name="description" content="{{ description }}">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Villa Lante di Bagnaia — Ministero della Cultura">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="{{ canonical | default(site.url + page.url) }}">
+
+  <!-- Hreflang -->
+  {% if lang == 'it' or lang == undefined %}
+  <link rel="alternate" hreflang="it" href="{{ site.url }}{{ page.url }}">
+  <link rel="alternate" hreflang="en" href="{{ alternateUrl | default(site.url + '/en/') }}">
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ page.url }}">
+  {% else %}
+  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ page.url }}">
+  <link rel="alternate" hreflang="it" href="{{ alternateUrl | default(site.url + '/') }}">
+  <link rel="alternate" hreflang="x-default" href="{{ alternateUrl | default(site.url + '/') }}">
+  {% endif %}
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="{{ ogType | default('website') }}">
+  <meta property="og:title" content="{{ title }} | Villa Lante di Bagnaia">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:url" content="{{ canonical | default(site.url + page.url) }}">
+  <meta property="og:image" content="{{ site.url }}{{ ogImage | default(site.ogImageDefault) }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="{{ ogLocale | default('it_IT') }}">
+  <meta property="og:site_name" content="Villa Lante di Bagnaia">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ title }} | Villa Lante di Bagnaia">
+  <meta name="twitter:description" content="{{ description }}">
+  <meta name="twitter:image" content="{{ site.url }}{{ ogImage | default(site.ogImageDefault) }}">
+
+  <!-- Favicon -->
+  <link rel="icon" href="/images/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="/images/logo.png">
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"></noscript>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- Schema.org JSON-LD -->
+  {% if schemaType == 'TouristAttraction' or page.url == '/' %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TouristAttraction",
+    "name": "Villa Lante di Bagnaia",
+    "description": "Giardino manierista del XVI secolo, capolavoro di architettura del paesaggio con fontane monumentali e affreschi cinquecenteschi.",
+    "url": "https://www.villalante.it",
+    "image": "https://www.villalante.it/images/villa-lante-hero.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Via Jacopo Barozzi, 71",
+      "addressLocality": "Bagnaia",
+      "addressRegion": "VT",
+      "postalCode": "01100",
+      "addressCountry": "IT"
+    },
+    "telephone": "+390761288008",
+    "email": "drm-laz.villalante@cultura.gov.it",
+    "openingHours": ["Tu-Su 08:30-19:30"],
+    "priceRange": "€2-€8",
+    "sameAs": [
+      "https://musei.lazio.beniculturali.it/luoghi/villa-lante-a-bagnaia"
+    ]
+  }
+  </script>
+  {% endif %}
+
+  {% if schemaType == 'FAQPage' or page.url == '/visita/' %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quanto costa il biglietto per Villa Lante?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Il biglietto intero costa €8,00. Il ridotto (18-25 anni) è €2,00. I minori di 18 anni entrano gratis. La prima domenica del mese l'ingresso è gratuito per tutti."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quali sono gli orari di apertura di Villa Lante?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Villa Lante è aperta da martedì a domenica. Gli orari variano per stagione: 8:30-16:30 in inverno, fino alle 19:30 in estate (16 apr-15 set). Chiuso il lunedì, 1 gennaio, 1 maggio e 25 dicembre."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Come si arriva a Villa Lante da Roma?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Da Roma si percorrono circa 104 km via SS2 Via Cassia fino a Viterbo, poi si segue per Bagnaia (5 km). In auto: autostrada A1 uscita Attigliano, poi SP Bomarzese verso SS675 uscita Bagnaia."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Villa Lante è aperta durante i lavori di restauro?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sì, Villa Lante è aperta durante i lavori PNRR (fino primavera 2026), ma il percorso potrebbe subire limitazioni e alcune fontane potrebbero essere prive di acqua. Il biglietto è a tariffa ridotta."
+        }
+      }
+    ]
+  }
+  </script>
+  {% endif %}
+</head>
+<body>
+  <a href="#main" class="skip-link">Salta al contenuto principale</a>
+
+  {% include "partials/nav.njk" %}
+
+  <main id="main">
+    {{ content | safe }}
+  </main>
+
+  {% include "partials/footer.njk" %}
+
+  <!-- Sticky CTA mobile -->
+  <div class="sticky-cta" aria-label="Prenota una visita">
+    <a href="/visita/" {% if lang == 'en' %}href="/en/visit/"{% endif %}>
+      {% if lang == 'en' %}🎫 Book a Visit{% else %}🎫 Prenota una Visita{% endif %}
+    </a>
+  </div>
+
+  <!-- Chatbot (lazy, dopo 5s o click) -->
+  <div id="chatbot-placeholder"></div>
+
+  <!-- Nav script -->
+  <script>
+    // Hamburger menu
+    const burger = document.querySelector('.nav-hamburger');
+    const navMain = document.querySelector('.nav-main');
+    if (burger && navMain) {
+      burger.addEventListener('click', () => {
+        burger.classList.toggle('open');
+        navMain.classList.toggle('open');
+        document.body.style.overflow = navMain.classList.contains('open') ? 'hidden' : '';
+      });
+      // Close on nav link click
+      navMain.querySelectorAll('a').forEach(a => {
+        a.addEventListener('click', () => {
+          burger.classList.remove('open');
+          navMain.classList.remove('open');
+          document.body.style.overflow = '';
+        });
+      });
+    }
+
+    // Active nav link
+    const currentPath = window.location.pathname;
+    document.querySelectorAll('.nav-main a').forEach(a => {
+      if (a.getAttribute('href') === currentPath || 
+          (currentPath !== '/' && currentPath !== '/en/' && a.getAttribute('href') !== '/' && a.getAttribute('href') !== '/en/' && currentPath.startsWith(a.getAttribute('href')))) {
+        a.classList.add('active');
+      }
+    });
+  </script>
+
+  <!-- Chatbot lazy loader -->
+  <script>
+    function loadChatbot() {
+      if (document.getElementById('vl-chat-toggle')) return;
+      fetch('/chatbot-fragment.html')
+        .catch(() => {
+          // inline fallback: inject chatbot directly
+          inlineChatbot();
+        });
+    }
+
+    function inlineChatbot() {
+      const el = document.getElementById('chatbot-placeholder');
+      if (!el) return;
+      // Chatbot HTML inline
+      el.innerHTML = `{{ chatbotHtml | safe }}`;
+    }
+
+    // Load after 5s or on user interaction
+    let chatbotLoaded = false;
+    const loadOnce = () => {
+      if (!chatbotLoaded) {
+        chatbotLoaded = true;
+        inlineChatbotDirect();
+      }
+    };
+    setTimeout(loadOnce, 5000);
+    ['touchstart','mousemove','keydown','scroll'].forEach(e => 
+      window.addEventListener(e, loadOnce, { once: true, passive: true })
+    );
+
+    function inlineChatbotDirect() {
+      const el = document.getElementById('chatbot-placeholder');
+      if (!el) return;
+      el.innerHTML = CHATBOT_HTML;
+    }
+  </script>
+
+  <!-- Chatbot HTML injection -->
+  <script id="chatbot-data">
+    const CHATBOT_HTML = `
+      <div id="vl-chat-toggle" onclick="toggleChat()" aria-label="Apri assistente virtuale">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+      </div>
+      <div id="vl-chat-panel" style="display:none;">
+        <div id="vl-chat-header">
+          <span style="font-size:20px;">🏛</span>
+          <div style="flex:1;">
+            <div style="font-weight:600;font-size:15px;">Guida di Villa Lante</div>
+            <div style="font-size:11px;opacity:0.85;">AI Assistant • IT/EN</div>
+          </div>
+          <button onclick="toggleChat()" style="background:none;border:none;color:white;font-size:20px;cursor:pointer;padding:4px;">✕</button>
+        </div>
+        <div id="vl-chat-messages">
+          <div class="vl-msg vl-bot">Benvenuto! Sono la guida virtuale di <b>Villa Lante</b>. Chiedimi qualsiasi cosa! 🌿<br><small style="opacity:0.7;">Welcome! Ask me anything about Villa Lante!</small></div>
+        </div>
+        <div id="vl-chat-quick">
+          <button onclick="vlSendQuick('Orari e biglietti?')">🕐 Orari</button>
+          <button onclick="vlSendQuick('Cos\\'è la Catena d\\'Acqua?')">💧 Catena d'Acqua</button>
+          <button onclick="vlSendQuick('How to get there?')">🚗 Directions</button>
+          <button onclick="vlSendQuick('Dove dormire vicino?')">🏨 Dormire</button>
+        </div>
+        <div id="vl-chat-input">
+          <input type="text" id="vl-input" placeholder="Chiedi qualcosa..." onkeydown="if(event.key==='Enter')vlSend()">
+          <button onclick="vlSend()" id="vl-send-btn">➤</button>
+        </div>
+      </div>`;
+  </script>
+
+  <script src="/js/chatbot.js" async defer></script>
+</body>
+</html>
